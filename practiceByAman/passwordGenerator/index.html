@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassWord Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;200;300;400;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>PassWord Generator</h1>
+        <!-- Display Section -->
+        <div class="display-section">
+            <input readonly placeholder="PassWord" class="display" data-passwordDisplay>
+            <button copy-btn> 
+                <span  class="tooltip" data-copyMsg></span>
+                <img src="copy.svg" alt="copy-img" height="30px" width="23px">
+                
+            </button>
+        </div>
+        <!-- Input Section -->
+        <div class="input-section">
+            <!-- length Section -->
+            <div class="password-length-section">
+                <p>Password Length</p>
+                <span password-length>0</span>
+            </div>
+            <!-- slider -->
+           
+            <input type="range" min="1" max="20" step="1" input-length-slider>
+            
+            <!-- checkbox -->
+           
+            <div class="check" >
+             <input type="checkbox" id="uppercase">
+             <label for="uppercase">Include Uppercase Letters</label>
+            </div>
+
+           <div class="check" >
+                <input type="checkbox" id="lowercase">
+                <label for="lowercase">Include Lowercase Letters</label>
+            </div>
+
+            <div class="check" >
+                <input type="checkbox" id="numbers">
+                <label for="number">Include Numbers</label>
+            </div>
+
+            <div class="check" >
+                <input type="checkbox" id="symbols">
+                <label for="symbols">Include Symbols</label>
+            </div>
+            
+            <div class="password-strength">
+                <p>Strength</p>
+                <span data-indicator></span>
+            </div>
+            <!-- Generate  Button -->
+            
+            <button class="generate-button">Generate Button</button>
+            
+        </div>
+    </div>
+    <!-- <script src="script.js"></script> -->
+    
+</body>
+</html>
